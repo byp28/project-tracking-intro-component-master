@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+  <title>Frontend Mentor | Easybank landing page</title>
+</head>
+<body>
+  <header class="w-full bg-white flex z-13 justify-between px-22 h-20 items-center font-Public max-lg:px-12 max-lg:py-6 max-lg:fixed max-lg:top-0">
+    <h1><img src="./images/logo.svg" alt="logo"></h1>
+    <nav class="max-lg:hidden h-full">
+      <ul class="flex gap-8 text-neutral-600 h-full items-center">
+        <li class="flex cursor-pointer items-center relative h-full hover:text-black hover:before:absolute hover:before:content-[' '] hover:before:w-full hover:before:h-1 hover:before:bottom-0 hover:before:bg-linear-50 hover:before:from-[#31d06c]  hover:before:to-[#2cb8cf]">Home</li>
+        <li class="flex cursor-pointer items-center relative h-full hover:text-black hover:before:absolute hover:before:content-[' '] hover:before:w-full hover:before:h-1 hover:before:bottom-0 hover:before:bg-linear-50 hover:before:from-[#31d06c]  hover:before:to-[#2cb8cf]">About</li>
+        <li class="flex cursor-pointer items-center relative h-full hover:text-black hover:before:absolute hover:before:content-[' '] hover:before:w-full hover:before:h-1 hover:before:bottom-0 hover:before:bg-linear-50 hover:before:from-[#31d06c]  hover:before:to-[#2cb8cf]">Contact</li>
+        <li class="flex cursor-pointer items-center relative h-full hover:text-black hover:before:absolute hover:before:content-[' '] hover:before:w-full hover:before:h-1 hover:before:bottom-0 hover:before:bg-linear-50 hover:before:from-[#31d06c]  hover:before:to-[#2cb8cf]">Blog</li>
+        <li class="flex cursor-pointer items-center relative h-full hover:text-black hover:before:absolute hover:before:content-[' '] hover:before:w-full hover:before:h-1 hover:before:bottom-0 hover:before:bg-linear-50 hover:before:from-[#31d06c]  hover:before:to-[#2cb8cf]">Careers</li>
+      </ul>
+    </nav>
+    <button class="cursor-pointer bg-linear-50 from-[#31d06c] to-[#2cb8cf] text-white w-40 h-10 rounded-full max-lg:hidden">Request Invite</button>
+    <button id="open-menu" class="hidden max-lg:block">
+      <img id="hamburger" src="./images/icon-hamburger.svg" alt="">
+      <img id="close" class="hidden" src="./images/icon-close.svg" alt="">
+    </button>
+  </header>
+  <main class="font-Public">
+    <section class="flex bg-[#fafafa] pl-22 w-full h-screen max-lg:flex-col max-lg:pl-0 max-lg:h-auto max-lg:gap-5">
+      <div class="hidden max-lg:block max-lg:relative max-lg:w-full">
+        <img src="./images/bg-intro-mobile.svg" class="w-full" alt="">
+        <img src="./images/image-mockups.png" class="absolute top-0 max-lg:inset-x-0 max-lg:mx-auto" alt="">
+      </div>
+      <div class="h-full w-180 flex flex-col gap-8 justify-center max-lg:p-5 max-lg:text-center max-lg:w-full max-lg:items-center">
+        <h2 class="text-6xl max-lg:text-5xl">Next generation digital banking</h2>
+        <p class="text-base text-neutral-600">
+          Take your financial life online. Your Easybank account will be a one-stop-shop 
+          for spending, saving, budgeting, investing, and much more.
+        </p>
+        <button class="cursor-pointer bg-linear-50 from-[#31d06c] to-[#2cb8cf] text-white w-40 h-10 rounded-full">Request Invite</button>
+      </div>
+      <div class="relative overflow-hidden max-lg:hidden">
+        <img class="translate-x-30 -translate-y-38" src="./images/bg-intro-desktop.svg" alt="">
+        <img class="absolute top-0 translate-x-32 -translate-y-30 z-10 overflow-visible" src="./images/image-mockups.png" alt="">
+      </div>
+    </section>
+    <section class="w-full z-9 h-screen bg-[#f4f5f7] p-22 flex flex-col gap-10 relative z-0 max-lg:text-center max-lg:h-auto">
+      <h3 class="text-5xl max-lg:text-3xl">Why choose Easybank?</h3>
+      <p class="w-125 text-neutral-600 max-lg:w-full">We leverage Open Banking to turn your bank account into your financial hub. Control 
+        your finances like never before.
+      </p>
+      <div class="flex gap-6 max-lg:flex-col max-lg:gap-10">
+        <div class="flex flex-col gap-6 w-150 max-lg:w-full max-lg:items-center">
+          <img class="w-18 h-18" src="./images/icon-online.svg" alt="online">
+          <h4 class="text-3xl">Online Banking</h4>
+          <p class="text-base text-neutral-600">Our modern web and mobile applications allow you to keep track of your finances wherever you are in the world.</p>
+        </div>
+        <div class="flex flex-col gap-6 w-150 max-lg:w-full max-lg:items-center">
+          <img class="w-18 h-18" src="./images/icon-budgeting.svg" alt="online">
+          <h4 class="text-3xl">Simple Budgeting</h4>
+          <p class="text-base text-neutral-600">See exactly where your money goes each month. Receive notifications when you’re close to hitting your limits.</p>
+        </div>
+        <div class="flex flex-col gap-6 w-150 max-lg:w-full max-lg:items-center">
+          <img class="w-18 h-18" src="./images/icon-onboarding.svg" alt="online">
+          <h4 class="text-3xl">Fast Onboarding</h4>
+          <p class="text-base text-neutral-600">We don’t do branches. Open your account in minutes online and start taking control of your finances right away.</p>
+        </div>
+        <div class="flex flex-col gap-6 w-150 max-lg:w-full max-lg:items-center">
+          <img class="w-18 h-18" src="./images/icon-api.svg" alt="online">
+          <h4 class="text-3xl">Open API</h4>
+          <p class="text-base text-neutral-600">Manage your savings, investments, pension, and much more from one account. Tracking your money has never been easier.</p>
+        </div>
+      </div>
+    </section>
+    <section class="w-full h-auto bg-[#fafafa] p-22 flex flex-col gap-10 max-lg:h-auto">
+      <h3 class="text-5xl max-lg:text-4xl max-lg:text-center">Latest Articles</h3>
+      <div class="flex gap-8 max-lg:flex-col max-lg:items-center">
+        <div class="w-170 bg-white max-lg:w-90">
+          <img src="./images/image-currency.jpg" class="h-45 w-full" alt="confetti">
+          <div class="p-5 flex gap-3 flex-col">
+            <p class="text-sm text-neutral-600">By Claire Robinson</p>
+            <h4 class="text-xl cursor-pointer hover:text-[#31d06c]">Receive money in any currency with no fees</h4>
+            <p class="text-sm text-neutral-600">The world is getting smaller and we’re becoming more mobile. So why should you be forced to only receive money in a single …</p>
+          </div>
+        </div>
+        <div class="w-170 bg-white max-lg:w-90">
+          <img src="./images/image-restaurant.jpg" class="h-45 w-full" alt="confetti">
+          <div class="p-5 flex gap-3 flex-col">
+            <p class="text-sm text-neutral-600">By Claire Robinson</p>
+            <h4 class="text-xl cursor-pointer hover:text-[#31d06c]">Treat yourself without worrying about money</h4>
+            <p class="text-sm text-neutral-600">Our simple budgeting feature allows you to separate out your spending and set realistic limits each month. That means you …</p>
+          </div>
+        </div>
+        <div class="w-170 bg-white max-lg:w-90">
+          <img src="./images/image-plane.jpg" class="h-45 w-full" alt="confetti">
+          <div class="p-5 flex gap-3 flex-col">
+            <p class="text-sm text-neutral-600">By Claire Robinson</p>
+            <h4 class="text-xl cursor-pointer hover:text-[#31d06c]">Take your Easybank card wherever you go</h4>
+            <p class="text-sm text-neutral-600">We want you to enjoy your travels. This is why we don’t charge any fees on purchases while you’re abroad. We’ll even show you …</p>
+          </div>
+        </div>
+        <div class="w-170 bg-white max-lg:w-90">
+          <img src="./images/image-confetti.jpg" class="h-45 w-full" alt="confetti">
+          <div class="p-5 flex gap-3 flex-col">
+            <p class="text-sm text-neutral-600">By Claire Robinson</p>
+            <h4 class="text-xl cursor-pointer hover:text-[#31d06c]">Our invite-only Beta accounts are now live!</h4>
+            <p class="text-sm text-neutral-600">After a lot of hard work by the whole team, we’re excited to launch our closed beta. It’s easy to request an invite through the site ...</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer class="w-full h-50 flex px-35 py-15 bg-[#2d314e] Public-Sans justify-between items-center max-lg:h-auto max-lg:flex-col max-lg:justify-center max-lg:gap-10 max-lg:p-15">
+      <div class="flex gap-45 items-center max-lg:flex-col max-lg:gap-10">
+        <div class="flex flex-col gap-15 max-lg:gap-10">
+          <img src="./images/logo.svg" class="fill-white" alt="logo">
+          <div class="flex gap-3">
+            <img src="./images/icon-facebook.svg" class="cursor-pointer" alt="">
+            <img src="./images/icon-youtube.svg" class="cursor-pointer" alt="">
+            <img src="./images/icon-twitter.svg" class="cursor-pointer" alt="">
+            <img src="./images/icon-pinterest.svg" class="cursor-pointer" alt="">
+            <img src="./images/icon-instagram.svg" class="cursor-pointer" alt="">
+          </div>
+        </div>
+        <ul class="flex flex-col flex-wrap gap-4 w-80 h-30 text-neutral-200 max-lg:w-full max-lg:h-auto max-lg:gap-4 max-lg:text-center">
+          <li class="cursor-pointer hover:text-[#31d06c]">About Us</li>
+          <li class="cursor-pointer hover:text-[#31d06c]">Contact</li>
+          <li class="cursor-pointer hover:text-[#31d06c]">Blog</li>
+          <li class="cursor-pointer hover:text-[#31d06c]">Careers</li>
+          <li class="cursor-pointer hover:text-[#31d06c]">Support</li>
+          <li class="cursor-pointer hover:text-[#31d06c]">Privacy Policy</li>
+        </ul>
+      </div>
+      
+      <div class="flex flex-col justify-end items-end gap-10 max-lg:items-center">
+        <button class="cursor-pointer bg-linear-50 from-[#31d06c] to-[#2cb8cf] text-white w-40 h-10 rounded-full">Request Invite</button>
+        <p class="text-neutral-200">© Easybank. All Rights Reserved</p>
+      </div>
+    </footer>
+    <div id="overlay" class="w-full h-screen fixed top-0 z-12 bg-linear-to-t from-black/40 to-[#2c314b]/90 hidden min-lg:hidden">
+      <nav class="w-90 rounded-xl h-auto p-8 bg-white absolute top-25 mx-auto inset-x-0">
+        <ul class="flex gap-6 flex-col text-center">
+          <li>Home</li>
+          <li>About</li>
+          <li>Contact</li>
+          <li>Blog</li>
+          <li>Careers</li>
+        </ul>
+      </nav>
+    </div>
+  </main>
+  <script src="./script.js"></script>
+</body>
+</html>
